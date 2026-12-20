@@ -8,7 +8,7 @@
 * Email: wellingtonbastos@hotmail.com
 * LinkedIn: https://www.linkedin.com/in/wellingtonbastos/
 * GitHub: github.com/wellbastos
-* YouTube: youtube.com/@@miudotips
+* YouTube: youtube.com/@miudotips
 * Location: São paulo, Brasil
 
 ### Professional Expectations 🚀
