@@ -114,7 +114,7 @@ YouTube content creator, I lead community-driven projects and share technical kn
 ### Reclame AQUI
 
 * **Job Title**: Specialist Site Reliability Engineer 
-* **Date**: 02/20023 - Current
+* **Date**: 02/2023 - Current
 * **Role**: I work at the forefront of technological innovation, leading the transformation of infrastructure into a product (Infrastructure as a Product - IaP) and driving efficiency gains through automation, observability, and reliability.
 I have a strategic role in product modernization and standardization with a focus on Cloud Native practices, directly contributing to platform scalability, development team performance, and improving the developer experience.
 I also produce technical content to strengthen the Devops culture and disseminate best practices within the organization.
